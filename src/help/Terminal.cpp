@@ -4,7 +4,7 @@ Terminal::Terminal() {
 	initscr();
 	cbreak();
 	noecho();
-	//keypad(stdscr, TRUE);
+	keypad(stdscr, TRUE);
 	//curs_set(0);
 }
 

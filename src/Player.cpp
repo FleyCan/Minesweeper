@@ -7,27 +7,26 @@ Player::Player(std::size_t maxX, std::size_t maxY)
 {}
 
 void Player::move(std::size_t input) {
-	switch (input) {
-		case 'w':
-			if(position.getY() > 0) {
-				position.minusY();
-			}
-		break;
-		case 's':
-			if(position.getY() < maxY) {
-					position.plusY();
-			}
-		break;
-		case 'a':
-			if(position.getX() > 0) {
-				position.minusX();
-			}
-		break;
-		case 'd':
-			if(position.getX() < maxX) {
-				position.plusX();
-			}
-		break;
+	if(input == 'w' || input == 259) {
+		if(position.getY() > 0) {
+			position.minusY();
+		}
+	}
+	if(input == 's' || input == 258) {
+		if(position.getY() < maxY) {
+			position.plusY();
+		}
+	}
+	if(input == 'a' || input == 260) {
+		if(position.getX() > 0) {
+			position.minusX();
+		}
+	}
+	if(input == 'd' || input == 261) {
+		if(position.getX() < maxX) {
+			position.plusX();
+		}
 	}
 }
+
 
